@@ -1,5 +1,5 @@
 package Models;
 
-public class Platform {
+public class Platform{
     
 }
