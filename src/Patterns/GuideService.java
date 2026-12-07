@@ -1,5 +1,10 @@
 package Patterns;
+import Models.Guide;
 
-public class GuideService {
-    
+
+public interface GuideService {
+
+    void addGuide(Guide guide);
+    void removeGuide(Guide guide);
+
 }
