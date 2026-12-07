@@ -1,5 +1,11 @@
 package Models;
 
-public class Platform{
-    
+//Platforms are a predefined set of choices.
+public enum Platform{
+    Steam,
+    Xbox,
+    Playstation,
+    Nintendo,
+    Web
+
 }
