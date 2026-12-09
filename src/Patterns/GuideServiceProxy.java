@@ -18,7 +18,7 @@ public class GuideServiceProxy implements GuideService{
     if (guide == null){
         return;
     }
-
+    
     //Check if guide title is null or empty
     if (guide.getTitle() == null || guide.getTitle().isEmpty()){
         return;
